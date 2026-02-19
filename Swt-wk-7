@@ -1,0 +1,51 @@
+Question 1
+What is the primary purpose of the Defect Lifecycle (also known as the Bug Lifecycle)?
+a) To document the salary and roles of the testing team members.
+b) To track a defect from its initial discovery to its final closure, ensuring it is properly resolved.
+c) To assign a severity score to every bug found in the system.
+d) To list all the features that need to be developed in the next software release.
+
+Question 2
+Why is early defect identification crucial for software quality and project success?
+a) It eliminates the need for any testing later in the development process.
+b) It allows developers to write code faster.
+c) It significantly reduces the cost and effort required to fix the defect, as issues are cheapest to resolve in the initial stages.
+d) It guarantees that the final product will have zero defects.
+
+Question 3
+Which of the following is a primary method used to proactively identify defects in software?
+a) Reviewing project profit margins.
+b) Conducting code reviews, static analysis, and peer inspections.
+c) Updating the project manager on the team's progress.
+d) Writing user manuals before the code is written.
+
+Question 4
+Why is it important to log defects in a detailed and structured way within a test management tool?
+a) To keep a personal record for the tester's annual review.
+b) To ensure the development team has clear, reproducible steps to understand and fix the issue, facilitating effective communication and tracking.
+c) To automatically fix the bug without developer intervention.
+d) To bill the client for additional testing hours.
+
+Question 5
+During the defect lifecycle, a defect is often "Deferred". What does this status typically imply?
+a) The defect has been fixed and is ready for retesting.
+b) The defect is a duplicate of an already reported issue.
+c) The defect is not valid and has been rejected by the development team.
+d) The defect has been acknowledged but its fix is postponed to a future software release due to factors like low severity or time constraints.
+
+Answer Key & Explanations
+1. b) To track a defect from its initial discovery to its final closure, ensuring it is properly resolved.
+- Explanation: The defect lifecycle is a workflow that ensures every bug is accounted for, assigned, fixed, and verified in a controlled manner. It provides transparency and control over the quality process.
+
+2. c) It significantly reduces the cost and effort required to fix the defect, as issues are cheapest to resolve in the initial stages.
+- Explanation: This is a fundamental principle of software testing. The "Cost of Change" curve shows that fixing a requirements or design flaw after the product has been released is exponentially more expensive than catching it during the requirements or design phase.
+
+3. b) Conducting code reviews, static analysis, and peer inspections.
+- Explanation: These are all static testing techniques. They find defects by examining the project documentation and code without executing the program. This is a powerful way to catch errors early.
+
+4. b) To ensure the development team has clear, reproducible steps to understand and fix the issue, facilitating effective communication and tracking.
+- Explanation: A good defect report is the primary communication tool between the tester and the developer. It must be clear, concise, and complete (including steps to reproduce, actual vs. expected results, and environment details) so the developer can efficiently understand and resolve the problem.
+
+5. d) The defect has been acknowledged but its fix is postponed to a future software release due to factors like low severity or time constraints.
+- Explanation: "Deferred" (or "Postponed") is a common status indicating the team agrees it's a valid bug, but it won't be fixed in the current release cycle. It is important to track these for future releases to ensure they aren't forgotten.
+
